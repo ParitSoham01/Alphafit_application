@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">stitch-app</string>
+    <string name="title_activity_main">stitch-app</string>
+    <string name="package_name">com.alphafit.laboratory</string>
+    <string name="custom_url_scheme">com.alphafit.laboratory</string>
+</resources>
